@@ -1,1 +1,1 @@
-![](http://imgur.com/ESA6cFx)
+![[url=http://imgur.com/ESA6cFx][img]http://i.imgur.com/ESA6cFx.jpg[/img][/url]](http://i.imgur.com/ESA6cFx.jpg)
